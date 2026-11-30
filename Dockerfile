@@ -90,7 +90,7 @@ ARG \
   # renovate: datasource=deb depName=docker-buildx-plugin
   DOCKER_BUILDX_PLUGIN_VERSION=0.39.1-1~debian.13~trixie \
   # renovate: datasource=deb depName=docker-compose-plugin
-  DOCKER_COMPOSE_PLUGIN_VERSION=5.8.0-1~debian.13~trixie \
+  DOCKER_COMPOSE_PLUGIN_VERSION=5.8.1-1~debian.13~trixie \
   # renovate: datasource=repology depName=debian_13/fzf
   FZF_VERSION=0.60.3-1+b2 \
   # renovate: datasource=repology depName=debian_13/gh
@@ -251,11 +251,11 @@ RUN chmod +x /usr/local/bin/init-firewall.sh && \
 ARG CLI=""
 
 # renovate: antigravity=linux_amd64
-ARG ANTIGRAVITY_AMD64_URL=https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.18-6386224290725888/linux-x64/cli_linux_x64.tar.gz
-ARG ANTIGRAVITY_AMD64_SHA512=ef379ec869719112f696e8c7cfddf776618712e58fc38e53df80801d6528abb4677782c7c8778f9c09c9123fa44c2c32675d228c06f2a8f7a8f4214e75f5bb26
+ARG ANTIGRAVITY_AMD64_URL=https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.20-6722198040346624/linux-x64/cli_linux_x64.tar.gz
+ARG ANTIGRAVITY_AMD64_SHA512=18f3e9fde2aa605762b1b0950915fa6675ec19c2fbc207119ef20b1e8ff02ff6a85e5c7b90e3db44004127dc32bd0b5da717284624d339b7c559a143a30f2f4c
 # renovate: antigravity=linux_arm64
-ARG ANTIGRAVITY_ARM64_URL=https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.18-6386224290725888/linux-arm/cli_linux_arm64.tar.gz
-ARG ANTIGRAVITY_ARM64_SHA512=6c59cbce5a7632083dd4ef594296e52ce0abdc12f8b4ecb55523e093748cf178f8f8383d7e51e9ed7859ea6e46c83a43a7b46364b0e033dd13afb24d6bfbe4c8
+ARG ANTIGRAVITY_ARM64_URL=https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.20-6722198040346624/linux-arm/cli_linux_arm64.tar.gz
+ARG ANTIGRAVITY_ARM64_SHA512=03b1ead36217ab57eb10ab7ddeb2957133da12011b8b579786419a35c51a94757a66240af2cbd0e6de20a29020f9c8447d46baf8e812330f3f351e247f3755df
 
 RUN if [ -z "$CLI" ] || [ "$CLI" = "agy" ]; then \
     case "$TARGETARCH" in \
@@ -281,11 +281,11 @@ ENV \
 
 ARG \
   # renovate: datasource=npm depName=@anthropic-ai/claude-code
-  CLAUDE_CLI_VERSION=2.1.330 \
+  CLAUDE_CLI_VERSION=2.1.332 \
   # renovate: datasource=npm depName=@openai/codex
-  CODEX_CLI_VERSION=0.171.0 \
+  CODEX_CLI_VERSION=0.172.0 \
   # renovate: datasource=npm depName=@earendil-works/pi-coding-agent
-  PI_CLI_VERSION=1.6.0
+  PI_CLI_VERSION=1.6.1
 
 RUN if [ -n "$CLI" ]; then \
     case "$CLI" in \
