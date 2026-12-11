@@ -1,9 +1,9 @@
 # renovate: datasource=golang-version depName=go versioning=semver
 ARG GO_VERSION=1.27.5
 ARG GO_AMD64=linux-amd64.tar.gz
-ARG GO_AMD64_SHA256="7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840"
+ARG GO_AMD64_SHA256="174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91"
 ARG GO_ARM64=linux-arm64.tar.gz
-ARG GO_ARM64_SHA256="3392582988a273a87ab5043ee1b2c9c17a2c3c00580bf9326c47a2e0aaaeac92"
+ARG GO_ARM64_SHA256="6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb"
 
 ARG \
   # renovate: datasource=go depName=golang.org/x/tools/gopls
@@ -283,7 +283,7 @@ ARG \
   # renovate: datasource=npm depName=@anthropic-ai/claude-code
   CLAUDE_CLI_VERSION=2.1.339 \
   # renovate: datasource=npm depName=@openai/codex
-  CODEX_CLI_VERSION=0.174.0 \
+  CODEX_CLI_VERSION=0.177.1 \
   # renovate: datasource=npm depName=@earendil-works/pi-coding-agent
   PI_CLI_VERSION=1.8.0
 
