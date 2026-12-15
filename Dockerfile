@@ -7,7 +7,7 @@ ARG GO_ARM64_SHA256="6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0
 
 ARG \
   # renovate: datasource=go depName=golang.org/x/tools/gopls
-  GOPLS_VERSION=v0.24.0 \
+  GOPLS_VERSION=v0.25.0 \
   # renovate: datasource=go depName=golang.org/x/vuln
   GOVULNCHECK_VERSION=v1.11.0 \
   # renovate: datasource=go depName=github.com/securego/gosec/v2
@@ -251,11 +251,11 @@ RUN chmod +x /usr/local/bin/init-firewall.sh && \
 ARG CLI=""
 
 # renovate: antigravity=linux_amd64
-ARG ANTIGRAVITY_AMD64_URL=https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.28-5974023193100288/linux-x64/cli_linux_x64.tar.gz
-ARG ANTIGRAVITY_AMD64_SHA512=011437903a2f6ecd91e7ad84730a8601429ae143efdbd3ffe1878147674bd5d083a692d6af5324dd85bb81806d7e78deacf0b97b2cb24e5a75711699597ebc11
+ARG ANTIGRAVITY_AMD64_URL=https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.31-6688508300099584/linux-x64/cli_linux_x64.tar.gz
+ARG ANTIGRAVITY_AMD64_SHA512=b9ac5518d117a83a2e785a9d8e82f923a3b90fc2babf412fce90d374d82627a1b40e3b54896420e70b2cb2ecbdd92ba83f14b1400ca543d377da1ade3437bb9b
 # renovate: antigravity=linux_arm64
-ARG ANTIGRAVITY_ARM64_URL=https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.28-5974023193100288/linux-arm/cli_linux_arm64.tar.gz
-ARG ANTIGRAVITY_ARM64_SHA512=1e38c0ebd06af60180a5966bbae154679b96dd1532cb90e2ca812ca4b8f0ade8cee7d2fc81a8038424beadd3f557bfdc9b7f69db9ba9fe62806b169326f98d16
+ARG ANTIGRAVITY_ARM64_URL=https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.31-6688508300099584/linux-arm/cli_linux_arm64.tar.gz
+ARG ANTIGRAVITY_ARM64_SHA512=1d9356f01104f43ad851009ad0afd28edf909fe8e3d217469714841a44e38f788617468fa46990b95a53d3e56b7fe3602b76dc8781364215ddd6d498cd1527b9
 
 RUN if [ -z "$CLI" ] || [ "$CLI" = "agy" ]; then \
     case "$TARGETARCH" in \
@@ -281,11 +281,11 @@ ENV \
 
 ARG \
   # renovate: datasource=npm depName=@anthropic-ai/claude-code
-  CLAUDE_CLI_VERSION=2.1.339 \
+  CLAUDE_CLI_VERSION=2.1.346 \
   # renovate: datasource=npm depName=@openai/codex
-  CODEX_CLI_VERSION=0.177.1 \
+  CODEX_CLI_VERSION=0.177.3 \
   # renovate: datasource=npm depName=@earendil-works/pi-coding-agent
-  PI_CLI_VERSION=1.8.0
+  PI_CLI_VERSION=1.10.0
 
 RUN if [ -n "$CLI" ]; then \
     case "$CLI" in \
