@@ -283,7 +283,7 @@ ARG \
   # renovate: datasource=npm depName=@anthropic-ai/claude-code
   CLAUDE_CLI_VERSION=2.1.346 \
   # renovate: datasource=npm depName=@openai/codex
-  CODEX_CLI_VERSION=0.177.3 \
+  CODEX_CLI_VERSION=0.177.4 \
   # renovate: datasource=npm depName=@earendil-works/pi-coding-agent
   PI_CLI_VERSION=1.10.0
 
