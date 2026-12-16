@@ -251,11 +251,11 @@ RUN chmod +x /usr/local/bin/init-firewall.sh && \
 ARG CLI=""
 
 # renovate: antigravity=linux_amd64
-ARG ANTIGRAVITY_AMD64_URL=https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.31-6688508300099584/linux-x64/cli_linux_x64.tar.gz
-ARG ANTIGRAVITY_AMD64_SHA512=b9ac5518d117a83a2e785a9d8e82f923a3b90fc2babf412fce90d374d82627a1b40e3b54896420e70b2cb2ecbdd92ba83f14b1400ca543d377da1ade3437bb9b
+ARG ANTIGRAVITY_AMD64_URL=https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.32-6473668667244544/linux-x64/cli_linux_x64.tar.gz
+ARG ANTIGRAVITY_AMD64_SHA512=f6ad9a71eaedf44327e9923336b5997566d2c42a960871b7dc900b38fd6a8087b37f5d2a69d155ef885292c76de655cd70d0c4c29c9e0f5592bb7f6895125545
 # renovate: antigravity=linux_arm64
-ARG ANTIGRAVITY_ARM64_URL=https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.31-6688508300099584/linux-arm/cli_linux_arm64.tar.gz
-ARG ANTIGRAVITY_ARM64_SHA512=1d9356f01104f43ad851009ad0afd28edf909fe8e3d217469714841a44e38f788617468fa46990b95a53d3e56b7fe3602b76dc8781364215ddd6d498cd1527b9
+ARG ANTIGRAVITY_ARM64_URL=https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.32-6473668667244544/linux-arm/cli_linux_arm64.tar.gz
+ARG ANTIGRAVITY_ARM64_SHA512=b70c88fcc428517080a2b3978b517a85bcbded6ce90d72feb7b377ee3561536fcb58a18e4a250cc853ca2ee06a338a592541c940ae51c905bf6beec41232ee16
 
 RUN if [ -z "$CLI" ] || [ "$CLI" = "agy" ]; then \
     case "$TARGETARCH" in \
@@ -281,9 +281,9 @@ ENV \
 
 ARG \
   # renovate: datasource=npm depName=@anthropic-ai/claude-code
-  CLAUDE_CLI_VERSION=2.1.346 \
+  CLAUDE_CLI_VERSION=2.1.347 \
   # renovate: datasource=npm depName=@openai/codex
-  CODEX_CLI_VERSION=0.177.4 \
+  CODEX_CLI_VERSION=0.178.0 \
   # renovate: datasource=npm depName=@earendil-works/pi-coding-agent
   PI_CLI_VERSION=1.10.0
 
