@@ -17,7 +17,7 @@ ARG \
   # renovate: datasource=go depName=github.com/bufbuild/buf
   BUF_VERSION=v1.76.0 \
   # renovate: datasource=go depName=github.com/sqlc-dev/sqlc
-  SQLC_VERSION=v1.31.1
+  SQLC_VERSION=v1.32.0
 
 FROM node:26-trixie@sha256:92161bd46fb90ae229ff170d73c37f231bb152f52d2264b72b8ac5d00c760f21 AS go-tools-builder
 
@@ -128,7 +128,7 @@ ARG \
   # renovate: datasource=repology depName=debian_13/ripgrep
   RIPGREP_VERSION=14.1.1-1+b4 \
   # renovate: datasource=repology depName=debian_13/sudo
-  SUDO_VERSION=1.9.16p2-3+deb13u8 \
+  SUDO_VERSION=1.9.16p2-3+deb13u9 \
   # renovate: datasource=repology depName=debian_13/terraform
   TERRAFORM_VERSION=1.15.2-1 \
   # renovate: datasource=repology depName=debian_13/tree
@@ -251,11 +251,11 @@ RUN chmod +x /usr/local/bin/init-firewall.sh && \
 ARG CLI=""
 
 # renovate: antigravity=linux_amd64
-ARG ANTIGRAVITY_AMD64_URL=https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.3-6436761342181376/linux-x64/cli_linux_x64.tar.gz
-ARG ANTIGRAVITY_AMD64_SHA512=f54007ef7aaafea36535459780c4450f86bf37c402503a87d880363645400eab63fda19fcf2deb55e451bbf901968ece1590e648a91e43be3ac072314ce1104f
+ARG ANTIGRAVITY_AMD64_URL=https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/linux-x64/cli_linux_x64.tar.gz
+ARG ANTIGRAVITY_AMD64_SHA512=ec5844c3130cd78b9ccdb10ec9bf6f6ec960933b4cc3efe7c23c6a80b4635591d2a4b3cc9d8e25c5afe0b60adddca3452cbea67112bade42f09240ad5e1d3272
 # renovate: antigravity=linux_arm64
-ARG ANTIGRAVITY_ARM64_URL=https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.3-6436761342181376/linux-arm/cli_linux_arm64.tar.gz
-ARG ANTIGRAVITY_ARM64_SHA512=2dfabab22d081f94d9b6abfddd2a06dc2afacbd64fc13889d128f644c1cdc1742db510351c38925a12d1f5da2c7c9bab5ce88f938df62517d8205e4e25b741a6
+ARG ANTIGRAVITY_ARM64_URL=https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.4-4620199824064512/linux-arm/cli_linux_arm64.tar.gz
+ARG ANTIGRAVITY_ARM64_SHA512=4ccca64dd7eb8aafcc0513350f4d7f3b46c71c2a71751eca329a0c492b4c59fe627d9e741786dcba0fb02c70143747392eb1380573ce0629690868afee409265
 
 RUN if [ -z "$CLI" ] || [ "$CLI" = "agy" ]; then \
     case "$TARGETARCH" in \
@@ -281,11 +281,11 @@ ENV \
 
 ARG \
   # renovate: datasource=npm depName=@anthropic-ai/claude-code
-  CLAUDE_CLI_VERSION=2.1.353 \
+  CLAUDE_CLI_VERSION=2.1.357 \
   # renovate: datasource=npm depName=@openai/codex
   CODEX_CLI_VERSION=0.180.0 \
   # renovate: datasource=npm depName=@earendil-works/pi-coding-agent
-  PI_CLI_VERSION=1.10.0
+  PI_CLI_VERSION=1.11.0
 
 RUN if [ -n "$CLI" ]; then \
     case "$CLI" in \
